@@ -1,0 +1,6 @@
+year,pattern_id,pattern_name,nominal_split,start_date,parent_a_nights,parent_b_nights,total_nights,parent_a_pct,parent_b_pct,interactive_url
+2027,2-2-3,2-2-3 Rotation,50/50,2027-01-01,183,182,365,50.14,49.86,https://custodyyear.com/2-2-3-custody-schedule
+2027,2-2-5-5,2-2-5-5 Rotation,50/50,2027-01-01,183,182,365,50.14,49.86,https://custodyyear.com/2-2-5-5-custody-schedule
+2027,alt-weeks,Alternating Weeks (7-7),50/50,2027-01-01,183,182,365,50.14,49.86,https://custodyyear.com/alternating-weeks-custody-schedule
+2027,3-4-4-3,3-4-4-3 Rotation,50/50,2027-01-01,183,182,365,50.14,49.86,https://custodyyear.com/3-4-4-3-custody-schedule
+2027,eow,Every Other Weekend (60/40 - 80/20 base),Standard,2027-01-01,53,312,365,14.52,85.48,https://custodyyear.com/every-other-weekend-custody-schedule
