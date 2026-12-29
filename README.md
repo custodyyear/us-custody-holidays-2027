@@ -23,11 +23,11 @@ Starting `2027-01-01` (Friday), without holiday overrides (365 nights total):
 
 | Rotation | Nominal Split | Parent A Nights | Parent B Nights | Calculator |
 |---|---|---|---|---|
-| **2-2-3** | 50/50 | 183 (50.14%) | 182 (49.86%) | [2-2-3 Schedule](https://custodyyear.com/2-2-3-custody-schedule) |
-| **2-2-5-5** | 50/50 | 183 (50.14%) | 182 (49.86%) | [2-2-5-5 Schedule](https://custodyyear.com/2-2-5-5-custody-schedule) |
-| **Alternating Weeks (7-7)** | 50/50 | 183 (50.14%) | 182 (49.86%) | [Alternating Weeks](https://custodyyear.com/alternating-weeks-custody-schedule) |
-| **3-4-4-3** | 50/50 | 183 (50.14%) | 182 (49.86%) | [3-4-4-3 Schedule](https://custodyyear.com/3-4-4-3-custody-schedule) |
-| **Every Other Weekend (Base)** | Standard | 53 (14.52%) | 312 (85.48%) | [Every Other Weekend](https://custodyyear.com/every-other-weekend-custody-schedule) |
+| **2-2-3** | 50/50 | 183 (50.14%) | 182 (49.86%) | [2-2-3 Schedule](https://custodyyear.com/schedules/2-2-3) |
+| **2-2-5-5** | 50/50 | 183 (50.14%) | 182 (49.86%) | [2-2-5-5 Schedule](https://custodyyear.com/schedules/2-2-5-5) |
+| **Alternating Weeks (7-7)** | 50/50 | 183 (50.14%) | 182 (49.86%) | [Alternating Weeks](https://custodyyear.com/schedules/week-on-week-off) |
+| **3-4-4-3** | 50/50 | 183 (50.14%) | 182 (49.86%) | [3-4-4-3 Schedule](https://custodyyear.com/schedules/3-4-4-3) |
+| **Every Other Weekend (Base)** | Standard | 53 (14.52%) | 312 (85.48%) | [Every Other Weekend](https://custodyyear.com/schedules/every-other-weekend) |
 
 Need exact overnight counts with holidays included? Use the free [2027 Overnight Calculator](https://custodyyear.com/overnight-calculator) or [Printable 2027 Custody Calendar](https://custodyyear.com/printable-custody-calendar-2027).
 
